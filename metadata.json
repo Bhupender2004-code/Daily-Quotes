@@ -1,0 +1,6 @@
+{
+  "name": "Daily Quotes",
+  "description": "An offline-first random quote generator with warm editorial typography, copy and share actions, persistent favourites, and light/dark themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

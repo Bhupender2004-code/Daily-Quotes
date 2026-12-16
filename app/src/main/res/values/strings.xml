@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Daily Quotes</string>
+    <string name="app_tagline">A little inspiration every day.</string>
+    <string name="footer_motivation">Stay inspired. Keep growing.</string>
+    <string name="action_new_quote">New Quote</string>
+    <string name="action_copy_quote">Copy</string>
+    <string name="action_share_quote">Share</string>
+    <string name="action_favourite">Save to favourites</string>
+    <string name="action_unfavourite">Remove from favourites</string>
+    <string name="action_open_favourites">Open favourite quotes</string>
+    <string name="action_toggle_theme">Switch light or dark theme</string>
+    <string name="action_navigate_back">Back to Daily Quotes</string>
+    <string name="favourites_title">Favourite Quotes</string>
+    <string name="favourites_subtitle">Saved inspirations kept offline</string>
+    <string name="favourites_empty_title">No favourites saved yet</string>
+    <string name="favourites_empty_body">Tap the heart on any quote to keep it here for quiet reflection anytime.</string>
+    <string name="favourites_browse_cta">Explore Quotes</string>
+    <string name="message_quote_copied">Quote copied successfully.</string>
+    <string name="message_copy_failed">Could not copy quote.</string>
+    <string name="message_share_failed">No app available to share this quote.</string>
+    <string name="message_favourite_added">Added to favourites.</string>
+    <string name="message_favourite_removed">Removed from favourites.</string>
+    <string name="message_favourite_error">Unable to update favourites right now.</string>
+    <string name="empty_catalog_title">No quotes available</string>
+    <string name="empty_catalog_body">The quote collection is currently unavailable.</string>
+    <string name="share_chooser_title">Share Quote</string>
+    <string name="cd_app_logo">Daily Quotes emblem</string>
+    <string name="cd_quote_mark">Decorative opening quotation mark</string>
+</resources>
